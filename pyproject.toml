@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "voiceclone-lite"
+version = "1.0.0"
+description = "Lightweight Local AI Voice Cloning Engine CLI"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [
+    {name = "gitstq"}
+]
+keywords = ["voice", "clone", "tts", "speech", "ai", "voiceprint", "mfcc", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Sound/Audio",
+    "Environment :: Console",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+voiceclone = "voiceclone_lite.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
